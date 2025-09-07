@@ -3,6 +3,10 @@
 @import "footer.css";
 @import "main.css";
 
+:root {
+  --button-primary: rgba(254, 111, 15, 0.8);
+}
+
 .media-info-msg {
   position: absolute;
   top: 0;
@@ -13,11 +17,11 @@
   justify-content: center;
   align-items: center;
   background-color: azure;
-  opacity: 1;
+  display: block;
 }
 
 @media screen and (max-width: 380px) {
   .media-info-msg {
-    opacity: 0;
+    display: none;
   }
 }

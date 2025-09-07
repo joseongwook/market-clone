@@ -47,4 +47,10 @@ main {
   color: #ffffff;
   padding: 10px 15px;
   border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.wirte-btn :hover {
+  background-color: rgba(254, 111, 15, 0.8);
 }
